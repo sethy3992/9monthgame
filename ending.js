@@ -6,7 +6,7 @@ window.ENDING_LETTER = {
 
 you made it.
 
-you found all nine hearts. you explored all the little places, found all the secrets, probably got annoyed at some of the jumps, and hopefully didn't get too frustrated with whatever silly enemy i decided to put in your way. xd
+you found all nine hearts. you explored all the little places, found all the secrets, probably got annoyed at some of the jumps xd
 
 i wish i could see your face right now. i wish i could be sitting next to you, watching you read this, and occasionally looking over just to see your reaction. i'd probably be smiling at you like an idiot, honestly.
 
@@ -14,7 +14,7 @@ but since i can't do that right now, i made this for you.
 
 and i really, really hope you take your time reading it. there's no rush. you don't have to finish it all at once. just sit somewhere comfortable, get cozy, and let me tell you a few things that i've wanted you to know.
 
-i love you, Rocío.
+i love *you*, Rocío.
 
 i know i say that a lot. sometimes it's probably so frequent that you don't even think twice about it anymore. but i don't think i'll ever get tired of saying it. there's something so strange and wonderful about being able to look at another person and genuinely feel that much affection for them. i never want those three little words to become something i say without thinking. every time i tell you i love you, i mean it.
 
